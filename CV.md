@@ -48,9 +48,9 @@ Building cross-chain message routing through Supra with a payload-agnostic publi
 
 ## Talks and Publications
 
-- **BINUS University, Indonesia** | Web3 security and smart contract auditing workshop, Jul 2026
-- **BITS Pilani, Dubai Campus** | Guest lecture on smart contract vulnerabilities for BITS463 Cryptography, May 2026
-- [A Survey on Cryptography](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=3114&id=8) | Published paper
+- **BINUS University, Indonesia.** Web3 security and smart contract auditing workshop, Jul 2026.
+- **BITS Pilani, Dubai Campus.** Guest lecture on smart contract vulnerabilities for BITS463 Cryptography, May 2026.
+- [A Survey on Cryptography](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=3114&id=8). Published paper.
 
 ## Technical Skills
 
