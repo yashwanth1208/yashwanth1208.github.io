@@ -6,7 +6,7 @@ permalink: /CV
 # Yashwanth Sai Sollu
 
 **[Twitter](https://x.com/Yash_1208)** - **[LinkedIn](https://www.linkedin.com/in/yashwanth-sai-sollu-009a50201/)** -
-**[GitHub](https://github.com/yashwanth-supra)** - **[Blog](https://yashwanth1208.github.io/)**<br>
+**[GitHub](https://github.com/yashwanth1208)** - **[Blog](https://yashwanth1208.github.io/)**<br>
 **yashwanthsaisollu@gmail.com** - **India**
 
 ---
@@ -42,9 +42,11 @@ Building cross-chain message routing through Supra with a payload-agnostic publi
 
 ## Open Source Contributions
 
-- **[Besu #12158](https://github.com/besu-eth/besu/pull/12158)** fixed Ethereum block validation so local block-building blob limits no longer affect which imported blocks a node accepts.
-- **[Zed #68016](https://github.com/zed-industries/zed/pull/68016)** skipped empty Rust rope pushes, reducing the shared 64 KiB benchmark from 363 ns to 3.9 ns per iteration.
-- **[Zed #68028](https://github.com/zed-industries/zed/pull/68028)** prevented a Tailwind language server adapter panic on non-object JSON settings.
+- **[Besu (2 merged PRs)](https://github.com/besu-eth/besu/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** separated local blob-building limits from block validation and bounded optimistic gas estimates by the transaction limit.
+- **[Zed (2 merged PRs)](https://github.com/zed-industries/zed/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** skipped empty Rust rope pushes (363 ns to 3.9 ns benchmark) and prevented a Tailwind settings panic.
+- **[OpenObserve (1 merged PR)](https://github.com/openobserve/openobserve/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** preserved unlimited pagination across streaming search partitions.
+- **[LanceDB (10 merged PRs)](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** fixed data and query correctness across partial merges, schema and Arrow metadata, projections, zero limits, and empty-row scans.
+- **[Lance (3 merged PRs)](https://github.com/lance-format/lance/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** fixed scan and write handling for backtick column names and preserved row offsets in empty takes.
 
 ## Talks and Publications
 
