@@ -45,8 +45,8 @@ Building cross-chain message routing through Supra with a payload-agnostic publi
 - **[Besu (2 merged PRs)](https://github.com/besu-eth/besu/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** separated local blob-building limits from block validation and bounded optimistic gas estimates by the transaction limit.
 - **[Zed (2 merged PRs)](https://github.com/zed-industries/zed/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** skipped empty Rust rope pushes (363 ns to 3.9 ns benchmark) and prevented a Tailwind settings panic.
 - **[OpenObserve (1 merged PR)](https://github.com/openobserve/openobserve/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** preserved unlimited pagination across streaming search partitions.
-- **[LanceDB (10 merged PRs)](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** fixed data and query correctness across partial merges, schema and Arrow metadata, projections, zero limits, and empty-row scans.
-- **[Lance (3 merged PRs)](https://github.com/lance-format/lance/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** fixed scan and write handling for backtick column names and preserved row offsets in empty takes.
+- **[LanceDB (15 merged PRs)](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** fixed data and query correctness across partial updates, scans, projections, scoring, full-text search validation, schemas, and Arrow metadata.
+- **[Lance (8 merged PRs)](https://github.com/lance-format/lance/pulls?q=is%3Apr+is%3Amerged+author%3Ayashwanth1208)** fixed vector and full-text search semantics, scan paging and row filters, row-offset handling, and backtick column names in reads and writes.
 
 ## Talks and Publications
 
